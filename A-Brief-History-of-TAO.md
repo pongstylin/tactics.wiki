@@ -1,4 +1,4 @@
-Tactics Arena Online was a Flash-based game created in October 2003 by Seed (aka Vito Sze). The turn-based strategy game evolved from an earlier demo called "Tactics Core" that was published by Seed's self-founded company "Digital Seed Entertainment (DigiS).  
+Tactics Arena Online was a Flash-based game created in October 2003 by Seed (aka Vito Sze). The turn-based strategy game evolved from an earlier demo called "Tactics Core" that was published by Seed's self-founded company Digital Seed Entertainment (DigiS).  
 
 The game grew in popularity and eventually Seed entered into a special agreement and TAO Gaming, Inc hosted what came to be known as the "FPS" servers. Seed, meanwhile, continued making the game available on his own server called "Legends". There were differences both on the way that the game was monetized on both servers as well as the "Legends" server only allowing one scout unit per team, whereas "FPS" allowed two scouts per team. 
 
