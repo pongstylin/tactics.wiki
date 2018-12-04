@@ -25,4 +25,5 @@
 |22|Chaos Dragon*|Implemented|Image URLs|
 
 † Chaos Seed and Chaos Dragon are used on the special mode "The Armies of Order vs The Seed of Chaos"
+
 †† Champion is the "avatar" that shows up whenever no unit is selected. 
