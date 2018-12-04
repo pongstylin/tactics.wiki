@@ -15,14 +15,14 @@
 |12|Dragon Tyrant|Implemented|Image URLs|
 |13|Beast Rider|Not Implemented||
 |14|Dragonspeaker Mage|Not Implemented||
-|15|Chaos Seed*|Implemented|Image URLs|
+|15|Chaos Seed†|Implemented|Image URLs|
 |16|Wisp|Not Implemented||
 |17|Furgon|Not Implemented||
 |18|Shrub|Not Implemented||
-|19|Champion**|Implemented|JSON|
+|19|Champion††|Implemented|JSON|
 |20|Ambusher|Not Implemented||
 |21|Berserker|Not Implemented||
 |22|Chaos Dragon*|Implemented|Image URLs|
 
-* Chaos Seed and Chaos Dragon are used on the special mode "The Armies of Order vs The Seed of Chaos"
-** Champion is the "avatar" that shows up whenever no unit is selected. 
+† Chaos Seed and Chaos Dragon are used on the special mode "The Armies of Order vs The Seed of Chaos"
+†† Champion is the "avatar" that shows up whenever no unit is selected. 
