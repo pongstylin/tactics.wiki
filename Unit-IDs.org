@@ -1,10 +1,28 @@
-|ID|Name|
-|---+---|
-|0|Knight|
-|0|Knight|
-|0|Knight|
-|0|Knight|
-|0|Knight|
-|0|Knight|
-|0|Knight|
-|0|Knight|
+|ID|Name|Status|Asset Type|
+|---+---+------+----------|
+|0|Knight|Implemented|Image URLs|
+|1|Pyromancer|Implemented|JSON|
+|2|Scout|Implemented|JSON|
+|3|Cleric|Implemented|JSON|
+|4|Barrier Ward|Not Implemented||
+|5|Lightning Ward|In Progress|JSON|
+|6|Dark Magic Witch|Implemented|JSON|
+|7|Assassin|Implemented|JSON|
+|8|Enchantress|Implemented|JSON|
+|9|Mud Golem|Not Implemented||
+|10|Frost Golem|Not Implemented||
+|11|Stone Golem|Not Implemented||
+|12|Dragon Tyrant|Implemented|Image URLs|
+|13|Beast Rider|Not Implemented||
+|14|Dragonspeaker Mage|Not Implemented||
+|15|Chaos Seed*|Implemented|Image URLs|
+|16|Wisp|Not Implemented||
+|17|Furgon|Not Implemented||
+|18|Shrub|Not Implemented||
+|19|Champion**|Implemented|JSON|
+|20|Ambusher|Not Implemented||
+|21|Berserker|Not Implemented||
+|22|Chaos Dragon*|Implemented|Image URLs|
+
+* Chaos Seed and Chaos Dragon are used on the special mode "The Armies of Order vs The Seed of Chaos"
+** Champion is the "avatar" that shows up whenever no unit is selected. 
