@@ -22,7 +22,7 @@
 |19|Champion††|Implemented|JSON|
 |20|Ambusher|Not Implemented||
 |21|Berserker|Not Implemented||
-|22|Chaos Dragon*|Implemented|Image URLs|
+|22|Chaos Dragon†|Implemented|Image URLs|
 
 † Chaos Seed and Chaos Dragon are used on the special mode "The Armies of Order vs The Seed of Chaos"
 
