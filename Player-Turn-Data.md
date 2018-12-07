@@ -28,7 +28,7 @@ The current player is indicated by the "player" team index.  The list of teams a
 
 The board state is contained within a 2-dimensional "units" array.  It is a list of units organized by team.  Every team must be represented even if it has zero units.  The order of teams is governed by the list of teams in the [[Game Data]].
 
-Player actions are contained in the "actions" array.  Actions are classified by "type".  Both moving and attacking are performed upon a "tile".  If more than one tile was affected by an attack, the "tile" should be the tile that the user selected, but the "results" is expected to contain one result per unit affected by the asset.  After the attack has been acted out, the game will show the effect of the attack on each unit in the order that the results appear in "results".
+Player actions are contained in the "actions" array.  The action "type" is the method to use on the unit to execute the action.  Both moving and attacking are performed upon a "tile".  If more than one tile was affected by an attack, the "tile" should be the tile that the user selected, but the "results" is expected to contain one result per unit affected by the asset.  After the attack has been acted out, the game will show the effect of the attack on each unit in the order that the results appear in "results".
 
 ## Example: First Turn
 This example includes 2 teams using default formation.  No actions have been made yet.
