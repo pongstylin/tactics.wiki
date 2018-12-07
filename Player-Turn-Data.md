@@ -266,11 +266,11 @@ The non-playable Chaos Seed unit is unique in that it has the ability to counter
       "unit": [5, 4],
       "tile": [5, 5],
       "blocked": true,
-      "countered": {
-        "type": "heal",
-        "unit": [5, 5],
-        "tile": [5, 1],
-      },
+    },
+    {
+      "type": "heal",
+      "unit": [5, 5],
+      "tile": [5, 1],
       "results": [
         {
           "unit": [5, 1],
