@@ -7,5 +7,5 @@ Welcome to the tactics wiki!
 [[A Brief History of TAO]]
 
 ## Dev Reference ##
-[[Unit IDs]]
-[[Player Turn Data]]
+* [[Unit IDs]]
+* [[Player Turn Data]]
