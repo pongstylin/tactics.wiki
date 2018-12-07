@@ -267,40 +267,28 @@ The non-playable Chaos Seed unit is unique in that it has the ability to counter
       "tile": [5, 5],
       "blocked": true,
       "countered": {
+        "type": "heal",
         "unit": [5, 5],
         "tile": [5, 1],
-        "mHealth": 0,
       },
       "results": [
         {
-          "unit": [8, 1],
-          "focusing": [[7, 1], [6, 2], [9, 2]],
-        },
-        {
-          "unit": [7, 1],
-          "paralyzed": [[8, 1]],
-        },
-        {
-          "unit": [6, 2],
-          "paralyzed": [[8, 1]],
-        },
-        {
-          "unit": [9, 2],
-          "paralyzed": [[8, 1]],
+          "unit": [5, 1],
+          "mHealth": 0,
         }
       ],
     },
     {
       "type": "turn",
-      "unit": [8, 1],
-      "direction": "S",
+      "unit": [5, 4],
+      "direction": "N",
     },
     {
       "type": "end",
       "results": [
         {
-          "unit": [8, 1],
-          "mRecovery": 2,
+          "unit": [5, 4],
+          "mRecovery": 1,
         }
       ]
     }
