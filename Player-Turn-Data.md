@@ -248,7 +248,7 @@ The non-playable Chaos Seed unit is unique in that it has the ability to counter
         "type": "ChaosSeed",
         "tile": [5, 5],
       }
-    ]
+    ],
     [...],
     [...],
     [...],
