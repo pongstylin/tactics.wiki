@@ -1,7 +1,7 @@
 The purpose of this document is to define the form and use of player turn data to make sure it covers all use cases and can be efficiently exchanged between clients and servers.
 
 ## Definition
-The player turn data consists of 2 high-level data points:
+The player turn data consists of 3 high-level data points:
 1. Board state
 2. Player actions
 3. The identifier of the player playing the turn.
