@@ -5,7 +5,7 @@
 |2|Scout|Implemented|JSON|
 |3|Cleric|Implemented|JSON|
 |4|Barrier Ward|Not Implemented||
-|5|Lightning Ward|In Progress|JSON|
+|5|Lightning Ward|Implemented|JSON|
 |6|Dark Magic Witch|Implemented|JSON|
 |7|Assassin|Implemented|JSON|
 |8|Enchantress|Implemented|JSON|
