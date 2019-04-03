@@ -49,9 +49,11 @@ Notes:
   "playerId": Number | String,     // optional
   "name": String,                  // optional
   "bot": Boolean,                  // optional; default: false
-  "set": [
-    "type": UnitType,
-    "assignment": TileID,
+  "set": [                         // Entries: 1+
+    {
+      "type": UnitType,
+      "assignment": TileID,
+    }
   ]
 }
 ```
