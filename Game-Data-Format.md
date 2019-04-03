@@ -12,6 +12,7 @@ Notes:
 * If a game `type` is set, then additional constraints may be placed on teams.
 * `teams` order dictates turn order.
 * A game starts and `started` is assigned once all teams are not null.
+* DateTime values are expressed in simplified extended ISO format (ISO-8601).
 
 ```
 {
