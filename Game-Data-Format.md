@@ -42,11 +42,12 @@ Notes:
 * `playerId` is not directly used in game-play, but is intended to reference an authenticated player.
 * Normally, the `set.assignment` tiles must be north of board center.
 * Team colors are dictated by the client, not the server.
+* The default team name can be the name of the color assigned to the team by the client.
 
 ```
 {
   "playerId": Number | String,     // optional
-  "name": String,                  // optional; default: `color`,
+  "name": String,                  // optional
   "bot": Boolean,                  // optional; default: false
   "set": [
     "type": UnitType,
