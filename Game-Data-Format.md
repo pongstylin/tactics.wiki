@@ -12,6 +12,7 @@ Notes:
 * If a game `type` is set, then additional constraints may be placed on teams.
 * `teams` order dictates turn order.
 * A game starts and `started` is assigned once all teams are not null.
+* Once a game starts, an initial entry is added to the `turns` list.
 * DateTime values are expressed in simplified extended ISO format (ISO-8601).
 
 ```
@@ -20,12 +21,35 @@ Notes:
   "teams": [                       // Entries: 2-5
     TeamData | null
   ],
-  "turns": [
+  "turns": [                       // Entries: 0+
     {
-      "units": [
+      "units": [                       // Entries: teams.length
+        [
+          {
+            "id": Number,
+            "type": UnitType,
+            "assignment": TileID
+          },
+          ...
+        ],
+        ...
+      ],
+      "actions": [
         {
-          "type": UnitType,
-          "assignment": TileID,
+          "type": ActionType,
+          "unit": UnitID,                // optional; required for: type=move,attack,turn
+          "assignment": TileID,          // optional; required for: type=move
+          "target": TileID,              // optional; required for: type=attack
+          "direction": SimpleDirection,  // optional; required for: type=turn
+          "results": [                   // optional
+            {
+              "unit": UnitID,
+              "changes": {
+              },
+              "results": [               // optional
+              ]
+            }
+          ]
         }
       ]
     }
