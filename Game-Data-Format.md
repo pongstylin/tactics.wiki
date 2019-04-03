@@ -1,0 +1,56 @@
+## Status: Work In Progress
+
+## Goals
+
+Concise, readable, discrete
+
+## Data Types
+
+### GameData
+
+Notes:
+* If a game `type` is set, then additional constraints may be placed on teams.
+* `teams` order dictates turn order.
+* A game starts and `started` is assigned once all teams are not null.
+
+```
+{
+  "type": GameType,                // optional
+  "teams": [                       // Entries: 2-5
+    TeamData | null
+  ],
+  "turns": [
+    {
+      "units": [
+        {
+          "type": UnitType,
+          "assignment": TileID,
+        }
+      ]
+    }
+  ],
+
+  "created": DateTime,
+  "started": DateTime,
+  "ended": DateTime
+}
+```
+
+### TeamData
+
+Notes:
+* `playerId` is not directly used in game-play, but is intended to reference an authenticated player.
+* Normally, the `set.assignment` tiles must be north of board center.
+* Team colors are dictated by the client, not the server.
+
+```
+{
+  "playerId": Number | String,     // optional
+  "name": String,                  // optional; default: `color`,
+  "bot": Boolean,                  // optional; default: false
+  "set": [
+    "type": UnitType,
+    "assignment": TileID,
+  ]
+}
+```
