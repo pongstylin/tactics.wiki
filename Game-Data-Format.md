@@ -14,7 +14,7 @@ Notes:
 * A game starts and `started` is assigned once all teams are not null.
 * Once a game starts, an initial entry is added to the `turns` list.
 * DateTime values are expressed in simplified extended ISO format (ISO-8601).
-* `actions.type` includes, but is not limited to: move, attack, turn, breakFocus, endTurn
+* `actions.type` values include: move, attack, turn, breakFocus, endTurn
 
 ```
 {
@@ -46,6 +46,8 @@ Notes:
             {
               "unit": UnitID,
               "changes": {
+                "mHealth": Number,
+                ...
               },
               "results": [               // optional
               ]
