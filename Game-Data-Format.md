@@ -37,11 +37,11 @@ Notes:
       "actions": [
         {
           "type": ActionType,
-          "unit": UnitID,                // optional; required for: type=move,attack,turn
-          "assignment": TileID,          // optional; required for: type=move
-          "target": TileID,              // optional; required for: type=attack
-          "direction": SimpleDirection,  // optional; required for: type=turn
-          "results": [                   // optional
+          "unit": UnitID,                // optional; used by: type=move,attack,turn
+          "assignment": TileID,          // optional; used by: type=move
+          "target": TileID,              // optional; used by: type=attack
+          "direction": SimpleDirection,  // optional; used by: type=move,attack,turn
+          "results": [                   // optional; used by: type=attack,breakFocus,endTurn
             {
               "unit": UnitID,
               "changes": {
