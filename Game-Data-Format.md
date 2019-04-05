@@ -55,21 +55,11 @@ Notes:
       "actions": [
         {
           "type": ActionType,
-          "unit": UnitID,                // used by: type=move,attack,turn
-          "assignment": TileRef,         // used by: type=move
-          "target": TileRef,             // used by: type=attack
-          "direction": Direction,        // used by: type=move,attack,turn
-          "results": [                   // used by: type=attack,breakFocus,endTurn
-            {
-              "unit": UnitID,
-              "changes": {
-                "mHealth": Number,
-                ...
-              },
-              "results": [               // optional
-              ]
-            }
-          ]
+          "unit": UnitID,                  // used by: type=move,attack,turn
+          "assignment": TileRef,           // used by: type=move
+          "target": TileRef,               // used by: type=attack
+          "direction": Direction,          // used by: type=move,attack,turn
+          "results": [ ActionResult, ...]  // used by: type=attack,breakFocus,endTurn
         }
       ]
     }
@@ -102,5 +92,23 @@ Notes:
       "assignment": TileRef,
     }
   ]
+}
+```
+
+### ActionResult
+
+Notes:
+* Each result of an action describes the effect of the action on a specific unit.
+* The result(s) of an action are played for the viewer one-at-a-time.  For example, when a Cleric takes a heal action, the result of healing each unit is played for the viewer one-at-a-time.
+* If an action result has sub results, they are played at the same time.  For example, when an Enchantress breaks focus, the result is the Enchantress no longer being focused, but paralysis is also lifted from all affected units at the same time as (sub) results.
+
+```
+{
+  "unit": UnitID,
+  "changes": {
+    "mHealth": Number,
+    ...
+  },
+  "results": [ ActionResult, ... ]  // optional
 }
 ```
