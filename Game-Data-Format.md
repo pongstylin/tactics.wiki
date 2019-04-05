@@ -41,15 +41,8 @@ Notes:
   ],
   "turns": [                       // Entries: 0+
     {
-      "units": [                       // Entries: teams.length
-        [
-          {
-            "id": Number,
-            "type": UnitType,
-            "assignment": TileRef
-          },
-          ...
-        ],
+      "units": [                      // Entries: teams.length
+        [ UnitData, ... ],
         ...
       ],
       "actions": [
@@ -96,10 +89,22 @@ Notes:
 }
 ```
 
+### UnitData
+At the minimum, unit data includes the unit's ID, type, and assignment.  All other properties of a unit are assumed to have their default values unless explicitly changed here.
+
+```
+{
+  "id": Number,
+  "type": UnitType,
+  "assignment": TileRef,
+  ...
+}
+```
+
 ### ActionResult
+Each result of an action describes the effect of the action on a specific unit.
 
 Notes:
-* Each result of an action describes the effect of the action on a specific unit.
 * The result(s) of an action are played for the viewer one-at-a-time.  For example, when a Cleric takes a heal action, the result of healing each unit is played for the viewer one-at-a-time.
 * If an action result has sub results, they are played at the same time.  For example, when an Enchantress breaks focus, the result is the Enchantress no longer being focused, but paralysis is also lifted from all affected units at the same time as (sub) results.
 * The `changes` describe one or more changes to the unit using unit object property name and value pairs.
