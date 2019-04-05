@@ -8,4 +8,4 @@ Welcome to the tactics wiki!
 
 ## Dev Reference ##
 * [[Unit Type IDs]]
-* [[Player Turn Data]]
+* [[Game Data]]
