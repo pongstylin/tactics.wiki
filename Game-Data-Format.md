@@ -90,7 +90,7 @@ Notes:
 ```
 
 ### UnitData
-At the minimum, unit data includes the unit's ID, type, and assignment.  All other properties of a unit are assumed to have their default values unless explicitly changed here.
+Unit data describes a living unit at a given point-in-time during a game.  At the minimum, unit data includes the unit's ID, type, and assignment.  All other properties of a unit are assumed to have their default values unless explicitly changed here.
 
 ```
 {
