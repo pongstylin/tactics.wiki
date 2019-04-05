@@ -12,6 +12,8 @@ Concise, readable, discrete
 
 *ActionType* values are strings, e.g. "move", "attack", "turn", "breakFocus", "endTurn".
 
+*TeamID* values are index numbers for teams within the teams list.
+
 *UnitID* values are serial numbers assigned to units in the first turn and do not change from one turn to the next.
 
 *Direction* values are a single character, e.g. "N", "S", "E", "W".
@@ -74,7 +76,9 @@ Notes:
 
   "created": DateTime,
   "started": DateTime,
-  "ended": DateTime
+  "ended": DateTime,
+
+  "winnerId": TeamID | null
 }
 ```
 
