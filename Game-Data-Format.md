@@ -31,6 +31,7 @@ Notes:
 * `teams` order dictates turn order.
 * A game starts and `started` is assigned once all teams are not null.
 * Once a game starts, an initial entry is added to the `turns` list.
+* If `winnerId` is null and `ended` is set, then the game ended in a draw.
 
 ```
 {
