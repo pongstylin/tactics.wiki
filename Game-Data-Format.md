@@ -59,6 +59,7 @@ Notes:
           "assignment": TileRef,           // used by: type=move
           "target": TileRef,               // used by: type=attack
           "direction": Direction,          // used by: type=move,attack,turn
+          "colorId": ColorName,            // used by: type=phase (Chaos Seed/Dragon)
           "results": [ ActionResult, ... ]  // used by: type=attack,breakFocus,endTurn
         }
       ]
