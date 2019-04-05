@@ -59,7 +59,7 @@ Notes:
           "assignment": TileRef,           // used by: type=move
           "target": TileRef,               // used by: type=attack
           "direction": Direction,          // used by: type=move,attack,turn
-          "results": [ ActionResult, ...]  // used by: type=attack,breakFocus,endTurn
+          "results": [ ActionResult, ... ]  // used by: type=attack,breakFocus,endTurn
         }
       ]
     }
