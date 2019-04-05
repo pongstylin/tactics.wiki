@@ -107,6 +107,6 @@ Notes:
 {
   "unit": UnitID,
   "changes": ChangeMap,
-  "results": [ ActionResult, ... ]  // optional
+  "results": [ ActionResult, ... ]  // optional; Forbidden for sub results.
 }
 ```
