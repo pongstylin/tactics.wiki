@@ -4,7 +4,7 @@ The game grew in popularity and eventually Seed entered into a special agreement
 
 Many of us enjoyed playing the game immensely and formed friendships in-game that lasted past the time that the servers were shut down. It is not clear why the game was shut-down but the likely reasons are 1) the steady reduction of support of Flash applications, started by Steve Jobs with his clear stand of not supporting Flash on their Apple products and continuing with the convergence towards standards and HTML5 and 2) the reduction of paid "gold" accounts partly because of the first reason and also because the game unfortunately stopped receiving updates and was on maintenance mode. 
 
-The fans still keep the game alive, and one of the few surviving TAO sites is TAO Rankings: 
+The fans are still keep the game alive, and one of the few surviving TAO sites is TAO Rankings: 
 http://www.taorankings.com/
 
 BrutalRage published in TAO rankings the very first HTML5 version of TAO together with a new manifesto for the development. This GitHub project is the continuation of the effort and hopefully we may see a day where the game lives again. 
