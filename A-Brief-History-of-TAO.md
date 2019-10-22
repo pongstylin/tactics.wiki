@@ -7,4 +7,4 @@ Many of us enjoyed playing the game immensely and formed friendships in-game tha
 The fans are still keep the game alive, and one of the few surviving TAO sites is TAO Rankings: 
 http://www.taorankings.com/
 
-BrutalRage published in TAO rankings the very first HTML5 version of TAO together with a new manifesto for the development. This GitHub project is the continuation of the effort and hopefully we may see a day where the game lives again. 
+BrutalRage published in TAO rankings the very first HTML5 version of TAO together with a new manifesto for the development. This GitHub project is the continuation of the effort and hopefully we may see a day where the game lives again in its full original glory. 
